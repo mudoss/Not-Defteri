@@ -20,6 +20,10 @@ What the installer does: copies two executables to `%ProgramFiles%\NotDefteri` a
 `HKLM\...\Image File Execution Options\notepad.exe` (both the 64-bit and 32-bit registry views).
 A previously existing `Debugger` (for example a Notepad++ replacement) is saved and restored on Revert.
 
+## Screenshot
+
+![Not Defteri](screenshot.png)
+
 ## Features
 
 - **Language follows Windows:** Turkish UI on a Turkish system (using Windows 10 Turkish Notepad terminology), English otherwise.
