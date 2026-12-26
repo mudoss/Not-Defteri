@@ -7,6 +7,10 @@ supported `Image File Execution Options` hook, the same approach as the Task Man
 Everything that launches Notepad opens Not Defteri instead: `Win+R` -> `notepad`, "Open with" / "Edit",
 and `notepad file.txt` from a command line or another program.
 
+## Download
+
+The built **`NotDefteri-Setup.exe`** is included in this repository (and attached to the [latest release](https://github.com/mudoss/Not-Defteri/releases/latest)). Run it — it needs administrator permission once — and it installs Not Defteri with `NotDefteri.exe + NotDefteriLauncher.exe`.
+
 ## Install
 
 1. Extract the folder and double-click **`Activate Not Defteri.cmd`** (asks for administrator permission once).
