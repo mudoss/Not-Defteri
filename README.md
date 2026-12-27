@@ -1,6 +1,6 @@
 # Not Defteri
 
-![Screenshot](screenshot.png)
+![Preview](screenshot.png)
 
 Not Defteri is a clean, dark-mode text editor for Windows.
 
@@ -14,6 +14,12 @@ Not Defteri is a lightweight plain text editor modeled after Windows Notepad, fe
 - **📝 Fast Text Editing**: Instant file opening and editing.
 - **🌙 Modern Dark UI**: Easy on the eyes during late-night work.
 - **💾 Standard File Support**: Open, edit, and save `.txt` files seamlessly.
+
+---
+
+## Screenshots / Previews
+
+![Preview](screenshot.png)
 
 ---
 
