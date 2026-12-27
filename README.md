@@ -1,7 +1,5 @@
 # Not Defteri
 
-![Preview](screenshot.png)
-
 Not Defteri is a clean, dark-mode text editor for Windows.
 
 ## What It Is Used For
