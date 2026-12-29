@@ -79,7 +79,7 @@ namespace NotDefteri
             { "Kodlama:", "Encoding:" },
             { "Kodlar:  &f dosya adı   &d tarih   &t saat   &p sayfa   &l &c &r hizalama", "Codes:  &f file name   &d date   &t time   &p page   &l &c &r alignment" },
             { "Lütfen geçerli kenar boşluğu değerleri girin.", "Please enter valid margin values." },
-            { "MIT Lisansı. Bağımsız açık kaynak proje; Microsoft Corporation ile\r\nbağlantısı yoktur ve onun tarafından desteklenmez.", "MIT License. Independent open-source project, not affiliated\r\nwith or endorsed by Microsoft Corporation." },
+            { "PolyForm Noncommercial 1.0.0 lisansı. Bağımsız açık kaynak proje; Microsoft Corporation ile\r\nbağlantısı yoktur ve onun tarafından desteklenmez.", "PolyForm Noncommercial 1.0.0 license. Independent open-source project, not affiliated\r\nwith or endorsed by Microsoft Corporation." },
             { "Metin Belgeleri (*.txt)", "Text Documents (*.txt)" },
             { "Metin Belgeleri (*.txt)|*.txt|Tüm Dosyalar (*.*)|*.*", "Text Documents (*.txt)|*.txt|All Files (*.*)|*.*" },
             { "Not Defteri - Satıra Git", "Notepad - Goto Line" },

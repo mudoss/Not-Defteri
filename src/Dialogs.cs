@@ -254,7 +254,7 @@ namespace NotDefteri
             info.ForeColor = Color.FromArgb(200, 200, 200);
             Controls.Add(info);
 
-            Label legal = Theme.Lbl(L.T("MIT Lisansı. Bağımsız açık kaynak proje; Microsoft Corporation ile\r\nbağlantısı yoktur ve onun tarafından desteklenmez."), 24, 148);
+            Label legal = Theme.Lbl(L.T("PolyForm Noncommercial 1.0.0 lisansı. Bağımsız açık kaynak proje; Microsoft Corporation ile\r\nbağlantısı yoktur ve onun tarafından desteklenmez."), 24, 148);
             legal.ForeColor = Theme.Dim;
             Controls.Add(legal);
 
