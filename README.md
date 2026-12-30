@@ -1,71 +1,73 @@
 # Not Defteri
 
-Not Defteri is a clean, dark-mode text editor for Windows.
+Not Defteri, Windows için sade ve koyu temalı bir metin düzenleyicidir.
 
-## What It Is Used For
-Not Defteri is a lightweight plain text editor modeled after Windows Notepad, featuring a modern dark theme for distraction-free note-taking and coding.
-
----
-
-## Program Features
-
-- **📝 Fast Text Editing**: Instant file opening and editing.
-- **🌙 Modern Dark UI**: Easy on the eyes during late-night work.
-- **💾 Standard File Support**: Open, edit, and save `.txt` files seamlessly.
-- **🔎 Find & replace**: Find (`Ctrl+F`), Find next (`F3`), Replace (`Ctrl+H`) and Go To line (`Ctrl+G`).
-- **🧾 Encoding and line endings**: open and save UTF-8, UTF-8 with BOM, UTF-16 LE / BE or ANSI, with Windows (CRLF), Unix (LF) or Macintosh (CR) line endings — click the encoding or line-ending text in the status bar to change it.
-- **🖋️ Formatting**: word wrap, choose the font, zoom in / out, insert the current time and date (`F5`), page setup and printing.
-- **🧰 Extras**: Bing search for the selected text (`Ctrl+E`), right-to-left text and Unicode control characters from the right-click menu.
-- **🪄 Replaces Windows Notepad**: the installer makes Notepad (`notepad.exe`) open Not Defteri instead; uninstalling restores the original Notepad.
+## Ne İşe Yarar
+Not Defteri, Windows Notepad'in yerine geçen hafif bir düz metin düzenleyicisidir: dikkat dağıtmayan koyu arayüzüyle not almak ve kod yazmak için tasarlanmıştır.
 
 ---
 
-## Screenshots / Previews
+## Program Özellikleri
 
-![Preview](screenshot.png)
+- **📝 Hızlı düzenleme**: dosyalar anında açılır ve düzenlenir.
+- **🌙 Koyu arayüz**: gece çalışırken göz yormaz.
+- **💾 Standart dosyalar**: `.txt` dosyalarını sorunsuz açın, düzenleyin ve kaydedin.
+- **🔎 Bul ve değiştir**: Bul (`Ctrl+F`), Sonrakini bul (`F3`), Değiştir (`Ctrl+H`) ve Satıra git (`Ctrl+G`).
+- **🧾 Kodlama ve satır sonları**: UTF-8, BOM'lu UTF-8, UTF-16 LE / BE ya da ANSI olarak açın ve kaydedin; Windows (CRLF), Unix (LF) veya Macintosh (CR) satır sonlarını seçin — durum çubuğundaki kodlama ya da satır sonu yazısına tıklamanız yeterli.
+- **🖋️ Biçimlendirme**: sözcük kaydırma, yazı tipi seçimi, yakınlaştırma, tarih-saat ekleme (`F5`), sayfa düzeni ve yazdırma.
+- **🧰 Ekstra**: seçili metni Bing'de arama (`Ctrl+E`), sağ tık menüsünden sağdan sola yazma ve Unicode denetim karakterleri.
+- **🪄 Windows Notepad'in yerine geçer**: kurulum, `notepad.exe` açıldığında Not Defteri'nin açılmasını sağlar; kaldırınca orijinal Notepad geri gelir.
 
 ---
 
-## How to Use
+## Ekran Görüntüleri
 
-1. Launch Not Defteri.
-2. Type notes or open existing text files.
-3. Save your documents easily.
+![Önizleme](screenshot.png)
 
 ---
 
-## Download & Install
+## Nasıl Kullanılır
 
-1. Download `NotDefteri-Setup.exe` from the [Releases](https://github.com/mudoss/Not-Defteri/releases) page and run it (administrator permission is required); `NotDefteri.exe` is the portable copy and `NotDefteriLauncher.exe` is the small launcher the setup uses.
-2. The installer adds desktop and Start menu shortcuts and redirects `notepad.exe` to Not Defteri. `Revert to Windows Notepad.cmd` (or uninstalling from **Settings > Apps**) puts the original Notepad back.
-3. Runs on Windows 10 and Windows 11 — the .NET Framework 4.x it needs is already part of Windows.
+1. Not Defteri'ni başlatın.
+2. Not yazın ya da var olan bir metin dosyasını açın.
+3. Belgenizi kaydedin.
 
-Settings are stored in `%APPDATA%\NotDefteri`.
+---
 
-## Keyboard Shortcuts
+## İndirme ve Kurulum
 
-| Keys | Action |
+1. [Releases](https://github.com/mudoss/Not-Defteri/releases) sayfasından `NotDefteri-Setup.exe` indirip çalıştırın (yönetici izni gerekir); `NotDefteri.exe` taşınabilir kopyadır, `NotDefteriLauncher.exe` kurulumun kullandığı küçük başlatıcıdır.
+2. Kurulum masaüstü ve Başlat menüsü kısayollarını ekler ve `notepad.exe` komutunu Not Defteri'ne yönlendirir. `Revert to Windows Notepad.cmd` (ya da **Ayarlar > Uygulamalar**'dan kaldırmak) orijinal Notepad'i geri getirir.
+3. Windows 10 ve Windows 11'de çalışır — gereken .NET Framework 4.x Windows ile birlikte gelir.
+
+Ayarlar `%APPDATA%\NotDefteri` klasöründe tutulur.
+
+---
+
+## Klavye Kısayolları
+
+| Tuşlar | İşlem |
 |---|---|
-| `Ctrl+N` / `Ctrl+Shift+N` | New document / new window |
-| `Ctrl+O` | Open |
-| `Ctrl+S` / `Ctrl+Shift+S` | Save / Save as |
-| `Ctrl+P` | Print |
-| `Ctrl+Z` / `Ctrl+X` / `Ctrl+C` / `Ctrl+V` / `Ctrl+A` | Undo / cut / copy / paste / select all |
-| `Ctrl+F` / `F3` / `Shift+F3` | Find / find next / find previous |
-| `Ctrl+H` | Replace |
-| `Ctrl+G` | Go to line (word wrap off) |
-| `F5` | Insert time and date |
-| `Ctrl+Plus` / `Ctrl+Minus` / `Ctrl+0` | Zoom in / out / reset |
-| `Ctrl+E` | Search the selection with Bing |
-| `Del` | Delete the selection |
+| `Ctrl+N` / `Ctrl+Shift+N` | Yeni belge / yeni pencere |
+| `Ctrl+O` | Aç |
+| `Ctrl+S` / `Ctrl+Shift+S` | Kaydet / Farklı kaydet |
+| `Ctrl+P` | Yazdır |
+| `Ctrl+Z` / `Ctrl+X` / `Ctrl+C` / `Ctrl+V` / `Ctrl+A` | Geri al / kes / kopyala / yapıştır / tümünü seç |
+| `Ctrl+F` / `F3` / `Shift+F3` | Bul / sonrakini bul / öncekini bul |
+| `Ctrl+H` | Değiştir |
+| `Ctrl+G` | Satıra git (sözcük kaydırma kapalıyken) |
+| `F5` | Tarih ve saat ekle |
+| `Ctrl+Plus` / `Ctrl+Minus` / `Ctrl+0` | Yakınlaştır / uzaklaştır / sıfırla |
+| `Ctrl+E` | Seçili metni Bing'de ara |
+| `Del` | Seçimi sil |
 
 ---
 
-## License
+## Lisans
 
-Not Defteri is licensed under the **PolyForm Noncommercial License 1.0.0** — see [LICENSE](LICENSE) or <https://polyformproject.org/licenses/noncommercial/1.0.0>.
+Not Defteri **PolyForm Noncommercial License 1.0.0** ile lisanslıdır — bkz. [LICENSE](LICENSE) veya <https://polyformproject.org/licenses/noncommercial/1.0.0>.
 
-- **Allowed:** personal and other non-commercial use (study, hobby projects, private entertainment, research, non-commercial organizations).
-- **Not allowed:** commercial use, commercial distribution, or selling the software.
+- **İzin verilen:** kişisel ve diğer ticari olmayan kullanım (inceleme, hobi projeleri, özel eğlence, araştırma, ticari olmayan kuruluşlar).
+- **Yasak:** ticari kullanım, ticari dağıtım ve programın satılması.
 
-Copyright (c) 2026 mudoss. For commercial licensing, contact the author.
+Copyright (c) 2026 mudoss. Ticari lisans için yazarla iletişime geçin.
